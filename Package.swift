@@ -26,8 +26,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AdMixerMediationAdFitBinary",
-            url: "https://github.com/Nasmedia-Tech/iOS-SSP-AdFit-SPM/releases/download/2.0.1/AdMixerMediationAdFit2.0.1.xcframework.zip",
-            checksum: "d157185f6f1ec2a4ab611d0effb9bafc19c511f43464ae994e18577535cfcc5e"
+            url: "https://github.com/Nasmedia-Tech/iOS-SSP-AdFit-SPM/releases/download/2.0.2/AdMixerMediationAdFit2.0.2.xcframework.zip",
+            checksum: "6afbb57ff16e9ba804a757f6e353f490bae587b4b4bfa02d727c4747716af01a"
         ),
         .target(
             name: "iOS_SSP_AdFit_SPM",
