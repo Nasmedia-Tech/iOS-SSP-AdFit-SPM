@@ -17,10 +17,11 @@ let package = Package(
             url: "https://github.com/adfit/adfit-spm",
             "3.18.6"..<"3.23.0"
         ),
-        // SSP AdMixerMediation SDK — 2.0.0 부터 배너 onImpressionBanner(2.6.0 심볼) 호출
+        // SSP AdMixerMediation SDK — 2.0.0 부터 배너 onImpressionBanner(2.6.0 심볼) 호출.
+        // 2.1.0 부터 하한 2.8.0: AdFitSDK 의 노출 콜백으로만 노출을 집계하는 코어와 함께 쓴다
         .package(
             url: "https://github.com/Nasmedia-Tech/iOS-SSP-Mediation-SPM.git",
-            from: "2.6.1"
+            from: "2.8.0"
         )
     ],
     targets: [
